@@ -1,0 +1,11 @@
+{
+  "name": "dynamic-env-var-test-repo",
+  "version": "1.0.0",
+  "description": "Repository for testing dynamic environment variable failure",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "start": "node index.js"
+  },
+  "dependencies": {}
+}
